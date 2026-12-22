@@ -1,0 +1,5 @@
+[
+  { "title": "one cheap item", "products": ["Sauce Labs Onesie"], "expectedSubtotal": 7.99 },
+  { "title": "two items", "products": ["Sauce Labs Backpack", "Sauce Labs Bike Light"], "expectedSubtotal": 39.98 },
+  { "title": "three items", "products": ["Sauce Labs Fleece Jacket", "Sauce Labs Bolt T-Shirt", "Sauce Labs Onesie"], "expectedSubtotal": 73.97 }
+]

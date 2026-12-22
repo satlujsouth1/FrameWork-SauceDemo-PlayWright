@@ -1,0 +1,9 @@
+[
+  { "title": "standard user logs in", "username": "standard_user", "password": "secret_sauce", "shouldLogin": true },
+  { "title": "problem user logs in", "username": "problem_user", "password": "secret_sauce", "shouldLogin": true },
+  { "title": "performance glitch user logs in", "username": "performance_glitch_user", "password": "secret_sauce", "shouldLogin": true },
+  { "title": "locked out user is blocked", "username": "locked_out_user", "password": "secret_sauce", "shouldLogin": false, "error": "Epic sadface: Sorry, this user has been locked out." },
+  { "title": "wrong password", "username": "standard_user", "password": "wrong123", "shouldLogin": false, "error": "Epic sadface: Username and password do not match any user in this service" },
+  { "title": "empty username", "username": "", "password": "secret_sauce", "shouldLogin": false, "error": "Epic sadface: Username is required" },
+  { "title": "empty password", "username": "standard_user", "password": "", "shouldLogin": false, "error": "Epic sadface: Password is required" }
+]

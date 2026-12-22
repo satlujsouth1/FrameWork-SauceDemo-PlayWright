@@ -1,0 +1,5 @@
+firstName,lastName,postalCode,expectedError
+Test,User,140603,
+,User,140603,Error: First Name is required
+Test,,140603,Error: Last Name is required
+Test,User,,Error: Postal Code is required
